@@ -1,0 +1,11 @@
+Extension to download : 
+Live server
+Auto rename tag
+color picker
+ES7+
+Git graph
+gitlens
+html css support
+JS JSX snippet
+prettier
+tailwind CSS
